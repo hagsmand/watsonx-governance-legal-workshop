@@ -1,0 +1,498 @@
+{
+ "order": [
+  "p0-1-gear",
+  "p1-1-icons",
+  "p1-2-home",
+  "p1-3-mytasks",
+  "p1-4-person",
+  "p1-5-help",
+  "p1-6-about",
+  "p2-1-home",
+  "p2-2-menu",
+  "p2-3-inventory",
+  "p2-4-usecases",
+  "p2-5-search",
+  "p2-6-tabs",
+  "p2-7-tabmenu",
+  "p3-1-menu",
+  "p3-2-list",
+  "p3-3-search",
+  "p3-4-cards",
+  "p3-5-sort",
+  "p4-1-menu",
+  "p4-2-list",
+  "p4-3-record",
+  "p4-4-activity",
+  "p4-5-admin",
+  "p4-6-action",
+  "p5-1-menu",
+  "p5-2-risks",
+  "p5-3-risk",
+  "p5-4-related",
+  "p5-5-menu",
+  "p5-6-controls",
+  "p5-7-control",
+  "p6-1-menu",
+  "p6-2-mandates",
+  "p6-3-mandate",
+  "p6-4-report",
+  "p6-5-menu",
+  "p6-6-templates",
+  "p6-7-template",
+  "p6-8-editor"
+ ],
+ "figs": {
+  "p0-1-gear": {
+   "part": 0,
+   "raw": "p1-gear",
+   "labels": [
+    "X",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 1220
+  },
+  "p1-1-icons": {
+   "part": 1,
+   "raw": "p1-home",
+   "labels": [
+    "A",
+    "B",
+    "X",
+    "C",
+    "D"
+   ],
+   "w": 1100,
+   "h": 225
+  },
+  "p1-2-home": {
+   "part": 1,
+   "raw": "p1-home",
+   "labels": [
+    "A",
+    "1",
+    "X"
+   ],
+   "w": 1500,
+   "h": 829
+  },
+  "p1-3-mytasks": {
+   "part": 1,
+   "raw": "p1-mytasks",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "2"
+   ],
+   "w": 1500,
+   "h": 479
+  },
+  "p1-4-person": {
+   "part": 1,
+   "raw": "p1-person",
+   "labels": [
+    "3",
+    "A",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 783
+  },
+  "p1-5-help": {
+   "part": 1,
+   "raw": "p1-help",
+   "labels": [
+    "4",
+    "5",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 625
+  },
+  "p1-6-about": {
+   "part": 1,
+   "raw": "p1-about",
+   "labels": [
+    "A",
+    "B",
+    "6"
+   ],
+   "w": 1100,
+   "h": 838
+  },
+  "p2-1-home": {
+   "part": 2,
+   "raw": "p1-home",
+   "labels": [
+    "1",
+    "A"
+   ],
+   "w": 1500,
+   "h": 483
+  },
+  "p2-2-menu": {
+   "part": 2,
+   "raw": "p2-menu",
+   "labels": [
+    "A",
+    "2"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p2-3-inventory": {
+   "part": 2,
+   "raw": "p2-inventory",
+   "labels": [
+    "A",
+    "3"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p2-4-usecases": {
+   "part": 2,
+   "raw": "p2-uc",
+   "labels": [
+    "4",
+    "A",
+    "B"
+   ],
+   "w": 1500,
+   "h": 307
+  },
+  "p2-5-search": {
+   "part": 2,
+   "raw": "p2-search",
+   "labels": [
+    "5",
+    "6"
+   ],
+   "w": 1000,
+   "h": 661
+  },
+  "p2-6-tabs": {
+   "part": 2,
+   "raw": "p2-tabs",
+   "labels": [
+    "7",
+    "8",
+    "A",
+    "B"
+   ],
+   "w": 1500,
+   "h": 391
+  },
+  "p2-7-tabmenu": {
+   "part": 2,
+   "raw": "p2-tabmenu",
+   "labels": [
+    "9",
+    "A"
+   ],
+   "w": 1500,
+   "h": 783
+  },
+  "p3-1-menu": {
+   "part": 3,
+   "raw": "p3-menu-org",
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p3-2-list": {
+   "part": 3,
+   "raw": "p3-list",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p3-3-search": {
+   "part": 3,
+   "raw": "p3-search",
+   "labels": [
+    "4",
+    "A",
+    "5"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p3-4-cards": {
+   "part": 3,
+   "raw": "p3-grid",
+   "labels": [
+    "6",
+    "7",
+    "A",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p3-5-sort": {
+   "part": 3,
+   "raw": "p3-sort",
+   "labels": [
+    "8",
+    "A",
+    "B"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p4-1-menu": {
+   "part": 4,
+   "raw": "p2-inventory",
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p4-2-list": {
+   "part": 4,
+   "raw": "p4-list",
+   "labels": [
+    "4",
+    "5",
+    "A",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p4-3-record": {
+   "part": 4,
+   "raw": "p4-record",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "6",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p4-4-activity": {
+   "part": 4,
+   "raw": "p4-activity",
+   "labels": [
+    "A",
+    "7"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p4-5-admin": {
+   "part": 4,
+   "raw": "p4-admin",
+   "labels": [
+    "A",
+    "8",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p4-6-action": {
+   "part": 4,
+   "raw": "p4-action",
+   "labels": [
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 783
+  },
+  "p5-1-menu": {
+   "part": 5,
+   "raw": "p5-menu-assess",
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p5-2-risks": {
+   "part": 5,
+   "raw": "p5-risks",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "4",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p5-3-risk": {
+   "part": 5,
+   "raw": "p5-risk",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "X",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p5-4-related": {
+   "part": 5,
+   "raw": "p5-risk-related",
+   "labels": [
+    "A",
+    "B"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p5-5-menu": {
+   "part": 5,
+   "raw": "p5-menu-assess",
+   "labels": [
+    "5",
+    "6",
+    "7"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p5-6-controls": {
+   "part": 5,
+   "raw": "p5-controls",
+   "labels": [
+    "A",
+    "B",
+    "8"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p5-7-control": {
+   "part": 5,
+   "raw": "p5-control",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-1-menu": {
+   "part": 6,
+   "raw": "p6-menu-comp",
+   "labels": [
+    "1",
+    "2",
+    "3"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p6-2-mandates": {
+   "part": 6,
+   "raw": "p6-mandates",
+   "labels": [
+    "A",
+    "B",
+    "4"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-3-mandate": {
+   "part": 6,
+   "raw": "p6-mandate",
+   "labels": [
+    "A",
+    "B",
+    "X",
+    "5"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-4-report": {
+   "part": 6,
+   "raw": "p6-report",
+   "labels": [
+    "A",
+    "B",
+    "C"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-5-menu": {
+   "part": 6,
+   "raw": "p5-menu-assess",
+   "labels": [
+    "6",
+    "7",
+    "8"
+   ],
+   "w": 1000,
+   "h": 1015
+  },
+  "p6-6-templates": {
+   "part": 6,
+   "raw": "p6-templates",
+   "labels": [
+    "A",
+    "9"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-7-template": {
+   "part": 6,
+   "raw": "p6-template",
+   "labels": [
+    "A",
+    "10"
+   ],
+   "w": 1500,
+   "h": 787
+  },
+  "p6-8-editor": {
+   "part": 6,
+   "raw": "p6-editor",
+   "labels": [
+    "A",
+    "B",
+    "C",
+    "X",
+    "X",
+    "X"
+   ],
+   "w": 1500,
+   "h": 787
+  }
+ }
+}

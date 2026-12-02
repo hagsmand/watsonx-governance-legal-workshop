@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenPages for Beginners - 3-hour click-and-look workshop</title>
+<style>
+{{css}}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="toc" aria-label="Contents">
+  <strong class="toc-title">Contents</strong>
+  <h3>Start</h3>
+  <a href="#welcome">Welcome</a>
+  <a href="#how">How to follow this guide</a>
+  <a href="#agenda">Agenda</a>
+  <a href="#safety">Safety rules</a>
+  <h3>Workshop parts</h3>
+  <a href="#part1">1. Sign in and first look</a>
+  <a href="#part2">2. The menu and tabs</a>
+  <a href="#part3">3. Read a list</a>
+  <a href="#part4">4. Open a record</a>
+  <a href="#part5">5. AI risks and controls</a>
+  <a href="#part6">6. Laws and questionnaires</a>
+  <a href="#part7">7. Wrap-up</a>
+  <h3>Reference</h3>
+  <a href="#help">If something goes wrong</a>
+  <a href="#glossary">Words you will see</a>
+  <a href="#score">Quiz score</a>
+  <h3>Facilitator</h3>
+  <a href="#facilitator">Facilitator page</a>
+</nav>
+
+<main>
+<div class="bar" data-chrome>
+  <button type="button" class="open-toc" aria-expanded="false">Contents</button>
+  <ol class="route" aria-label="Workshop parts"><li><a href="#part1" title="Part 1: Sign in and first look">1</a></li><li><a href="#part2" title="Part 2: The menu and tabs">2</a></li><li><a href="#part3" title="Part 3: Read a list">3</a></li><li><a href="#part4" title="Part 4: Open a record">4</a></li><li><a href="#part5" title="Part 5: AI risks and controls">5</a></li><li><a href="#part6" title="Part 6: Laws and questionnaires">6</a></li><li><a href="#part7" title="Part 7: Wrap-up">7</a></li></ol>
+  <div class="prog" aria-hidden="true"></div>
+</div>
+
+<section id="welcome" class="page">
+<h1>OpenPages for Beginners</h1>
+<p class="sub">A 3-hour click-and-look workshop. You open screens and read them. You do not change anything.</p>
+
+<p><b>IBM OpenPages</b> is IBM's platform for governance, risk and compliance, often shortened to <b>GRC</b>. It is one place to keep track of the risks a company faces, the safeguards that reduce them, the laws that apply, and the AI projects under review. In this lab it appears as the <b>IBM watsonx Governance console</b> (OpenPages version {{version}}).</p>
+
+<div class="callout tip"><strong>By the end you will be able to</strong>
+<ul>
+  <li>sign in and find your way with the menu and tabs,</li>
+  <li>open a list, search it, sort it and switch its view,</li>
+  <li>open a record and read its tabs,</li>
+  <li>find the AI risks and the controls that answer them,</li>
+  <li>read a law and a questionnaire template,</li>
+  <li>tell which buttons are safe and which to leave alone.</li>
+</ul></div>
+
+<div class="callout stop"><strong>Look only, by design</strong>
+You will not create, edit, approve or delete anything today. Every picture marks the buttons that would change data with a black cross. Leave those alone.</div>
+</section>
+
+<section id="how" class="page">
+<h2>How to follow this guide</h2>
+<p>Every part follows the same pattern: a short goal, numbered steps, pictures from the lab, a box that tells you what you should see, and a quiz of 5 questions.</p>
+
+<div class="legend">
+  <div><span class="m c">1</span><span><b>Red number: click here.</b> Do the steps in number order. The same number is on the picture and in the step list. Numbers start again at 1 in every part.</span></div>
+  <div><span class="m l">A</span><span><b>Green letter: look, do not click.</b> It points at something to read. The text under the picture explains it.</span></div>
+  <div><span class="m x">x</span><span><b>Black cross: do not click.</b> This button changes data or takes you out of the console.</span></div>
+</div>
+
+<ul>
+  <li>Click any picture to see it bigger. Click again, or press <kbd>Esc</kbd>, to close it.</li>
+  <li>The pictures were taken on a lab screen. Your screen may show your own user name and slightly different numbers, for example <b>My Tasks (0)</b>. That is normal.</li>
+  <li>Pages can take 5 to 10 seconds to load. Grey boxes mean it is still loading. Wait, then continue.</li>
+  <li>If a menu stays open and you do not want it, click the same icon again, or click an empty part of the page.</li>
+  <li>If you are unsure, stop and ask. Stopping is always safe.</li>
+</ul>
+
+<div class="callout note"><strong>Before you start</strong>
+Your facilitator gives you a web link, a user name and a password. You also need a web browser window next to this guide.
+<ul class="chk">
+  <li><label><input type="checkbox"> I can open the link and sign in.</label></li>
+  <li><label><input type="checkbox"> I can see the page called <b>IBM watsonx | Governance console</b>.</label></li>
+</ul></div>
+</section>
+
+<section id="agenda" class="page">
+<h2>Agenda</h2>
+<table>
+  <tr><th style="width:20%">Time</th><th style="width:36%">Part</th><th>What you do</th></tr>
+  <tr><td>0:00 to 0:10</td><td><a href="#welcome">Welcome</a></td><td>Read how the guide works and the safety rules. Sign in.</td></tr>
+  <tr><td>0:10 to 0:30</td><td><a href="#part1">1. Sign in and first look</a></td><td>Home page, My Tasks, account menu, product version. 6 clicks.</td></tr>
+  <tr><td>0:30 to 0:55</td><td><a href="#part2">2. The menu and tabs</a></td><td>Open the menu, find a section, search the menu, use tabs. 9 clicks.</td></tr>
+  <tr><td>0:55 to 1:20</td><td><a href="#part3">3. Read a list</a></td><td>Open a list, search it, switch to cards, sort it. 8 clicks.</td></tr>
+  <tr><td>1:20 to 1:30</td><td colspan="2"><b>Break</b></td></tr>
+  <tr><td>1:30 to 1:55</td><td><a href="#part4">4. Open a record</a></td><td>Open a sample AI use case and read its tabs. 8 clicks.</td></tr>
+  <tr><td>1:55 to 2:20</td><td><a href="#part5">5. AI risks and controls</a></td><td>Open a risk and a control. 8 clicks.</td></tr>
+  <tr><td>2:20 to 2:48</td><td><a href="#part6">6. Laws and questionnaires</a></td><td>Open a law and a questionnaire template. 10 clicks.</td></tr>
+  <tr><td>2:48 to 3:00</td><td><a href="#part7">7. Wrap-up</a></td><td>Where to find what, a short hunt, open questions.</td></tr>
+</table>
+<p>Every part includes a 3-minute talk with no clicking and a quiz of about 4 minutes. The times are planning estimates: they were not tested with a group.</p>
+</section>
+
+<section id="safety" class="page">
+<h2>Safety rules</h2>
+<ol>
+  <li><b>Look only.</b> Open, scroll, read. Do not type into record fields.</li>
+  <li><b>Click only what a red number says.</b> Never click a black cross.</li>
+  <li><b>Ask when unsure.</b> Raise your hand. Stopping is always safe.</li>
+</ol>
+
+<h3>The gear icon is for administrators</h3>
+<p>The gear at the top right opens administrator tools. Changes there affect everyone, so you do not open it today.</p>
+
+<fig id="p0-1-gear" title="The administrator panel behind the gear icon" alt="The top-right corner of the console with the gear panel open. The panel lists Solution Configuration, Users and Security, System Configuration, Integrations, Configuration Management, Other and FastMap Import, and offers buttons to enable System Admin Mode and System Maintenance Mode. Black crosses mark the gear icon and both enable buttons.">
+  <k l="X">The gear icon. It opens administrator tools.</k>
+  <k l="X"><b>Enable System Admin Mode.</b> Changes how the whole system behaves.</k>
+  <k l="X"><b>Enable System Maintenance Mode.</b> Same reason.</k>
+</fig>
+
+<div class="callout stop"><strong>Buttons to leave alone in this workshop</strong>
+The gear icon, <b>New</b>, <b>Action</b>, <b>Associate</b>, <b>Copy from library</b>, the pencil and bin icons, <b>Change Profile</b>, <b>Log Out</b>, and links that open another website. All of them are marked with a black cross where you meet them.</div>
+</section>
+
+
+<section id="part1" class="page">
+<h2>Part 1 - Sign in and first look <span class="pill">20 min</span></h2>
+<p><b>Goal:</b> know what is on the first screen and what each icon at the top right is for.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+The <b>Home</b> page is your starting point. It shows the work assigned to you under <b>My Tasks</b>. The icons at the top right are for messages, help and your account.</div>
+
+<h3>Sign in</h3>
+<p>Open the link from your facilitator, type your user name and password, and sign in. You arrive on the <b>Home</b> page, with your user name in the greeting.</p>
+
+<h3>The five icons at the top right</h3>
+<p>Read them now. You use two of them in this part.</p>
+
+<fig id="p1-1-icons" title="The five icons at the top right" alt="The top-right corner of the console with five icons: a signpost, a bell, a gear, a person and a question mark. They are marked A, B, a black cross, C and D.">
+  <k l="A"><b>Guided tours</b> (signpost). Step-by-step tours and links to resources. Not used today.</k>
+  <k l="B"><b>Notifications</b> (bell). Opens a Notifications tab with messages and actions for you. An empty list is normal. Not used today.</k>
+  <k l="X"><b>Settings</b> (gear). Administrator tools. Do not click.</k>
+  <k l="C"><b>Your account</b> (person). Shows who you are signed in as. You open it in step 3.</k>
+  <k l="D"><b>Help</b> (question mark). Shows the product version. You open it in step 4.</k>
+</fig>
+
+<h3>Home and My Tasks</h3>
+<steps>
+  <s>Click the <b>My Tasks</b> tab.</s>
+</steps>
+
+<fig id="p1-2-home" title="The Home page" alt="The Home page of the console with the greeting Welcome, cpadmin and four tabs: Home, My Tasks (1), Subscription Tasks (0) and Oversight Tasks (0). The My Tasks tab is marked with a red 1.">
+  <k l="A">Your user name is in the greeting. On your screen it shows your own name.</k>
+  <k l="X">The <b>dashboard configuration</b> link is for people who set up the console. Do not click.</k>
+</fig>
+<p>The number in brackets counts the tasks assigned to you. Yours may be 0.</p>
+
+<steps>
+  <s>Look at the My Tasks page (Figure 1.3). Then click the <b>Home</b> tab to go back.</s>
+</steps>
+
+<fig id="p1-3-mytasks" title="The My Tasks tab" alt="The My Tasks tab showing a bar chart with one bar and a table with one row, the task WS-DEMO Contract Review Assistant, type Use Case, stage Use Case Data Gathering, due 12/6/2026. The Home tab is marked with a red 2.">
+  <k l="A">A chart of your tasks by week.</k>
+  <k l="B"><b>Filter By</b> changes what the chart and table show. You do not need it today.</k>
+  <k l="C">The table lists each task with its type, stage and due date. Here it holds one sample use case.</k>
+</fig>
+
+<h3>Your account menu</h3>
+<steps>
+  <s>Click the <b>person icon</b> at the top right. Read your user name.</s>
+</steps>
+
+<fig id="p1-4-person" title="The account menu" alt="The account menu opened from the person icon. It shows the user name cpadmin, U.S. English, Change Locale, the profile name OpenPages Modules Master, Change Profile, Light, Change Theme and Log Out. Black crosses mark Change Profile and Log Out. The person icon is marked with a red 3.">
+  <k l="A">Your user name. Check that you are signed in as yourself.</k>
+  <k l="X"><b>Change Profile.</b> Not used today.</k>
+  <k l="X"><b>Log Out.</b> Ends your session. Not used today.</k>
+</fig>
+<p>Click an empty part of the page to close the menu without choosing anything.</p>
+
+<h3>The product version</h3>
+<steps>
+  <s>Click the <b>question-mark icon</b> at the top right.</s>
+  <s>Click <b>About</b>.</s>
+</steps>
+
+<fig id="p1-5-help" title="The Help menu" alt="The Help menu opened from the question-mark icon. It lists Help, About, Build Information, IBM GRC Community and Cookie Statement. The question-mark icon is marked with a red 4 and About with a red 5. Black crosses mark Help and IBM GRC Community.">
+  <k l="X"><b>Help.</b> Not needed today. It may open a web page outside the console.</k>
+  <k l="X"><b>IBM GRC Community.</b> Not needed today. It may open a web page outside the console.</k>
+</fig>
+
+<steps>
+  <s>Look at the About window (Figure 1.6). Then click the <b>X</b> at its top right to close it.</s>
+</steps>
+
+<fig id="p1-6-about" title="The About window" alt="The About IBM OpenPages window. It names IBM watsonx Governance console, IBM OpenPages version 9.2.1.1 and deployment type Cloud Pak for Data, then lists the installed modules. A red 6 marks the close button.">
+  <k l="A">The product and its <b>version number</b>. Tell your facilitator if yours is different.</k>
+  <k l="B">The <b>modules</b> installed here. OpenPages is sold as modules; each adds screens for one kind of work. The folder paths you meet later start with <code>MRG</code>, short for Model Risk Governance.</k>
+</fig>
+
+<div class="callout good"><strong>You should see</strong>
+The Home page again, with its tabs. You have seen your task list, your user name and the product version.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>Which of the five icons do you think you will use most? Why is the gear kept apart from the others?</li><li>Your user name is shown in the account menu. Why might it matter that a system shows who is signed in?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>A menu stays open: click the same icon again, or click an empty part of the page. A new browser tab opened (it shows IBM's website): close that tab with its small x and you are back in the console. The page is blank or grey: wait 10 seconds, then refresh the page with <kbd>F5</kbd>.</p>
+</details>
+
+{{quiz 1}}
+</section>
+
+
+<section id="part2" class="page">
+<h2>Part 2 - The menu and tabs <span class="pill">25 min</span></h2>
+<p><b>Goal:</b> use the menu to reach any page, and use tabs to move between pages you opened.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+The three-line icon opens the <b>menu</b>: the map of OpenPages. Its sections group records by kind: Organization, Assessments, Inventory and so on. Every page you open gets its own <b>tab</b> so you can jump back.</div>
+
+<h3>Open the menu and find Use Cases</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+</steps>
+
+<fig id="p2-1-home" title="The three-line icon" alt="The top-left corner of the Home page. The three-line menu icon is marked with a red 1 and the house icon of the Home tab is marked A.">
+  <k l="A">The <b>house icon</b> is the Home tab. It stays on the left and cannot be closed.</k>
+</fig>
+
+<steps>
+  <s>Click <b>Inventory</b>. The section opens and its arrow turns up.</s>
+</steps>
+
+<fig id="p2-2-menu" title="The menu" alt="The open menu listing sections from Organization to Attachments, with a search box at the top. The search box is marked A and Inventory is marked with a red 2.">
+  <k l="A"><b>Search object type.</b> Type a word to shorten the menu. You use it in step 5.</k>
+</fig>
+
+<steps>
+  <s>Click <b>Use Cases</b>.</s>
+</steps>
+
+<fig id="p2-3-inventory" title="The Inventory section open" alt="The menu with the Inventory section open, showing Use Cases, Models, Deployments, Model Attestations, Model Inputs, Model Outputs, Model Links and Change Requests. Use Cases is marked with a red 3.">
+  <k l="A">An open section shows an arrow pointing up.</k>
+</fig>
+
+<p>The Use Cases page opens in a <b>new tab</b>. Wait until the grey boxes are replaced by a table.</p>
+
+<h3>Search the menu</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> again to open the menu.</s>
+</steps>
+
+<fig id="p2-4-usecases" title="The Use Cases page" alt="The Use Cases page with the heading Use Cases (3) and a new tab named Use Cases next to the Home tab. The menu icon is marked with a red 4." >
+  <k l="A">The number in brackets is how many records the list holds. Yours may differ.</k>
+  <k l="B">The page opened in a <b>new tab</b>.</k>
+</fig>
+
+<steps>
+  <s>Click in the <b>Search object type</b> box and type <code>risk</code>. The menu shrinks to the names that match.</s>
+  <s>Click <b>Risks</b>.</s>
+</steps>
+
+<fig id="p2-5-search" title="Searching the menu" alt="The menu with the word risk typed in the search box. It lists Assessments with Risk Assessments, Risk Assessment Evals, Risks and Risk Evals under it. The search box is marked with a red 5 and Risks with a red 6.">
+</fig>
+<p>The word <code>risk</code> found <b>Risks</b> under <b>Assessments</b>. This search filters the menu only. It does not search inside records.</p>
+
+<h3>Move between tabs</h3>
+<p>You now have two pages open: Use Cases and Risks.</p>
+<steps>
+  <s>Click the <b>Use Cases</b> tab to go back to that page.</s>
+  <s>Click the <b>three dots</b> at the right end of the tab bar.</s>
+</steps>
+
+<fig id="p2-6-tabs" title="The tab bar" alt="The Risks page with the tab bar showing Home, Use Cases and Risks. The Use Cases tab is marked with a red 7 and the three-dots icon at the right end with a red 8. The Risks tab is marked A and the heading Risks (100) is marked B.">
+  <k l="A">One tab for each page you opened.</k>
+  <k l="B">The heading tells you which page you are on.</k>
+</fig>
+
+<steps>
+  <s>Click <b>Close all tabs</b>. This only closes the pages you opened in the console. Nothing is deleted.</s>
+</steps>
+
+<fig id="p2-7-tabmenu" title="The tab menu" alt="The tab menu opened from the three dots. It lists Close all tabs, Home, Use Cases and Risks. Close all tabs is marked with a red 9 and Use Cases is marked A.">
+  <k l="A">The list jumps to any open page. Click a name to go there.</k>
+</fig>
+
+<div class="callout good"><strong>You should see</strong>
+The Home page with only the Home tab. You opened the menu, searched it, opened two pages, moved between them and closed them.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>Why group records into sections such as Organization, Assessments and Inventory?</li><li>When would typing in the menu search be quicker than opening the sections one by one?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>The menu is in the way: click the <b>X</b> where the three-line icon was. You cannot find a page: open the menu and type part of its name in the search box. A page shows grey boxes for a long time: wait 10 seconds, then refresh with <kbd>F5</kbd>.</p>
+</details>
+
+{{quiz 2}}
+</section>
+
+
+<section id="part3" class="page">
+<h2>Part 3 - Read a list <span class="pill">25 min</span></h2>
+<p><b>Goal:</b> open a list and use its search, its view switch and its sort.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+A <b>list</b> shows many records of one kind, one per row. The heading tells you how many there are. In this lab the <b>Business Entities</b> are the folders that other records are filed under, such as the AI Risk Library. In a real company they can also be departments or business units.</div>
+
+<h3>Open the Business Entities list</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Organization</b>.</s>
+  <s>Click <b>Business Entities</b>.</s>
+</steps>
+
+<fig id="p3-1-menu" title="Menu with Organization open" alt="The menu with the Organization section open, listing Business Entities, Locations, Business Services, Processes and more. The menu icon is marked with a red 1, Organization with a red 2 and Business Entities with a red 3." >
+</fig>
+
+<fig id="p3-2-list" title="The Business Entities list" alt="The Business Entities list with the heading Business Entities (22), a search box, a table with columns Name, Description, Executive Owner, Risk Appetite, In Scope, In RCSA Scope and Tags, and a bar at the bottom reading 1 to 22 of 22 items. A black cross marks the New button." >
+  <k l="A">The heading says how many records the list holds: <b>22</b>.</k>
+  <k l="B">The <b>column headings</b>. You click one in step 8.</k>
+  <k l="C">The bottom bar repeats the count. Up to 50 rows fit on one page.</k>
+  <k l="X"><b>New</b> starts a new record. Do not click.</k>
+</fig>
+<p>The grey line under each name shows where the record is filed, for example <code>Library &gt; MRG &gt; Agent Library</code>.</p>
+
+<h3>Search the list</h3>
+<steps>
+  <s>Click in the <b>Search</b> box above the table, type <code>Foundation</code> and press <kbd>Enter</kbd>.</s>
+  <s>Click the <b>x</b> at the right end of the search box to clear the search.</s>
+</steps>
+
+<fig id="p3-3-search" title="A search in the list" alt="The Business Entities page after searching for Foundation. The heading now reads Business Entities (1) and only the row Foundation Models is shown. The search box is marked with a red 4 and the clear button inside it with a red 5." >
+  <k l="A">The heading now says <b>(1)</b>: one record matches. The list changes only after you press Enter.</k>
+</fig>
+
+<h3>Switch the view</h3>
+<steps>
+  <s>Click the <b>cards icon</b> (four small squares) above the table.</s>
+  <s>Click the <b>list icon</b> (next to it, on the left) to go back to the table.</s>
+</steps>
+
+<fig id="p3-4-cards" title="The cards view" alt="The Business Entities page in cards view. Each record is a card with fields Description, Executive Owner, Risk Appetite, In Scope and In RCSA Scope. The cards icon is marked with a red 6 and the list icon next to it with a red 7. A black cross marks New." >
+  <k l="A">One <b>card</b> per record. Same records, different layout.</k>
+  <k l="X"><b>New.</b> Do not click.</k>
+</fig>
+
+<h3>Sort the list</h3>
+<steps>
+  <s>Click the <b>Name</b> heading once.</s>
+</steps>
+
+<fig id="p3-5-sort" title="Sorted by name" alt="The Business Entities list after clicking the Name heading. The Name heading is marked with a red 8, an arrow next to it points down and the first rows are WKRegEvents, WKCLibrary and WKC." >
+  <k l="A">The arrow shows the direction of the sort. It points down: Z to A.</k>
+  <k l="B">The first row changed from <b>Agent Library</b> to <b>WKRegEvents</b>.</k>
+</fig>
+<p>Clicking a heading only changes the order you see. It does not change any record. Click <b>Name</b> again to flip the order back.</p>
+
+<div class="callout good"><strong>You should see</strong>
+The list of 22 business entities again, in the order you like. You searched, switched the view and sorted, and nothing was changed.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>The list had 22 rows. How would you find one record in a list of 2,000?</li><li>Why is it useful that sorting and searching never change the records?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>The search shows <b>(0)</b>: check the spelling, then click the x in the search box and try again. The list did not change after typing: press <kbd>Enter</kbd>. You clicked <b>New</b> by mistake and a form opened: click <b>Cancel</b> at the top right. Nothing is saved.</p>
+</details>
+
+{{quiz 3}}
+</section>
+
+
+<section id="part4" class="page">
+<h2>Part 4 - Open a record <span class="pill">25 min</span></h2>
+<p><b>Goal:</b> open one record, a sample AI use case, and read its tabs.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+A <b>record</b> is one item: one use case, one risk, one law. A <b>use case</b> describes one AI project: what it is for, who owns it and where it stands in its review. The record page has a header, tabs, sections and a <b>Task guidance</b> panel on the right. The sample record <b>WS-DEMO Contract Review Assistant</b> was created for this workshop.</div>
+
+<h3>Find the sample use case</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Inventory</b>.</s>
+  <s>Click <b>Use Cases</b>.</s>
+</steps>
+
+<fig id="p4-1-menu" title="Menu with Inventory open" alt="The menu with the Inventory section open. The menu icon is marked with a red 1, Inventory with a red 2 and Use Cases with a red 3." >
+</fig>
+
+<p>The list may hold records from other people. Search for the sample so you see only that one.</p>
+<steps>
+  <s>Click in the <b>Search</b> box, type <code>WS-DEMO</code> and press <kbd>Enter</kbd>.</s>
+  <s>Click the name <b>WS-DEMO Contract Review Assistant</b>.</s>
+</steps>
+
+<fig id="p4-2-list" title="The sample use case in the list" alt="The Use Cases list after searching for WS-DEMO. The heading reads Use Cases (1) and the table shows WS-DEMO Contract Review Assistant with owner cpadmin and status Proposed. The search box is marked with a red 4 and the record name with a red 5. A black cross marks New." >
+  <k l="A"><b>Status</b> says where the record stands. This one is <b>Proposed</b>.</k>
+  <k l="X"><b>New.</b> Do not click.</k>
+</fig>
+
+<h3>Read the record</h3>
+<p>The record opens in a new tab. Wait until the sections appear.</p>
+<steps>
+  <s>Look at the record page (Figure 4.3). Then click the <b>Activity</b> tab.</s>
+</steps>
+
+<fig id="p4-3-record" title="The record page" alt="The record page of WS-DEMO Contract Review Assistant. The header shows the type Use Case, the name and the status Proposed. Tabs read Task, Activity, Admin and Security Performance Monitoring. The General section shows name, status, description, owner and purpose. On the right the Task guidance panel shows Workflow Information with the stage Use Case Data Gathering and the due date 12/6/2026. The Activity tab is marked with a red 6. Black crosses mark the pencil icon and the Select an action to validate box.">
+  <k l="A">The <b>type</b> of record: Use Case.</k>
+  <k l="B">The <b>status</b> of the record.</k>
+  <k l="C"><b>Workflow Information</b>: the <b>stage</b> the record is at and its due date.</k>
+  <k l="X">The <b>pencil</b> is an editing tool. Do not click.</k>
+  <k l="X"><b>Select an action to validate.</b> Do not click.</k>
+</fig>
+
+<steps>
+  <s>Look at the history (Figure 4.4). Then click the <b>Admin</b> tab.</s>
+</steps>
+
+<fig id="p4-4-activity" title="The Activity tab" alt="The Activity tab of the record. A table lists changes with the columns Activity type, Old value, New value, Modified by and Date and time. The Admin tab is marked with a red 7.">
+  <k l="A">Each row is a change: what changed, the new value, who did it and when. This is the record's <b>history</b>.</k>
+</fig>
+
+<steps>
+  <s>Look at Figure 4.5. Then click the <b>Task</b> tab to go back.</s>
+</steps>
+
+<fig id="p4-5-admin" title="The Admin tab" alt="The Admin tab of the record. It shows the General section and, lower down, an Associations section with the tabs Models and Deployments and the buttons New and Add. The Task tab is marked with a red 8.">
+  <k l="A"><b>Associations</b> link this record to other records, such as Models and Deployments. None are linked here.</k>
+  <k l="X"><b>New</b> (and <b>Add</b>) change the record. Do not click.</k>
+</fig>
+
+<h3>The Action button: look, do not click</h3>
+<p>The blue <b>Action</b> button at the top right is how a record is sent to its next stage. Pressing it changes the record, so we only look at the picture.</p>
+
+<fig id="p4-6-action" title="The Action menu" alt="The Action button at the top right of the record with its menu open. The menu holds one item, Send for risk and applicability scoping. Black crosses mark the Action button and that item." >
+  <k l="X"><b>Action.</b> Do not click.</k>
+  <k l="X"><b>Send for risk and applicability scoping.</b> This would move the record to its next stage. Do not click.</k>
+</fig>
+
+<div class="callout good"><strong>You should see</strong>
+The record page on its Task tab, status still <b>Proposed</b>, stage still <b>Use Case Data Gathering</b>. You read three tabs and changed nothing.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>What would you want to know about a record before you trusted it? Which tab helps?</li><li>Why might a system keep a history of every change?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>You cannot find the record: check that you typed <code>WS-DEMO</code> and pressed <kbd>Enter</kbd>. You clicked the pencil by mistake: do not type anything, click <b>Cancel</b> if it is shown, and tell your facilitator. You opened the Action menu by mistake: click the Action button again to close it and choose nothing.</p>
+</details>
+
+{{quiz 4}}
+</section>
+
+
+<section id="part5" class="page">
+<h2>Part 5 - AI risks and controls <span class="pill">25 min</span></h2>
+<p><b>Goal:</b> find an AI risk and a control, and see how they relate.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+A <b>risk</b> is something that could go wrong. A <b>control</b> is a safeguard that helps reduce a risk. In this lab the Risks list holds 100 AI risks and the Controls list holds 82 controls. The first ones you see are filed in the <b>AI Risk Library</b>. A library holds ready-made content. The <b>Copy from library</b> button on a risk page copies one in, but you will not press it today.</div>
+
+<h3>Open the Risks list</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Assessments</b>.</s>
+  <s>Click <b>Risks</b>.</s>
+</steps>
+
+<fig id="p5-1-menu" title="Menu with Assessments open" alt="The menu with the Assessments section open, listing Risk Assessments, Risk Assessment Evals, Control Objectives, Risks, Risk Evals, Controls, Control Evals and more. The menu icon is marked with a red 1, Assessments with a red 2 and Risks with a red 3.">
+</fig>
+
+<h3>Open one risk</h3>
+<steps>
+  <s>Look at the list (Figure 5.2). Then click the risk named <b>AI agent compliance</b>.</s>
+</steps>
+
+<fig id="p5-2-risks" title="The Risks list" alt="The Risks list with the heading Risks (100) and a table with columns Name, Description, Owner, Status, Basel Risk Category, Inherent Risk Rating, Residual Risk Rating and Tags. The first rows are Accountability of AI agent actions and AI agent compliance. A red 4 marks AI agent compliance. A black cross marks New.">
+  <k l="A">The list holds <b>100</b> risks. Fifty fit on a page.</k>
+  <k l="B">The grey line shows where each risk is filed. Here: the <b>AI Risk Library</b>.</k>
+  <k l="C"><b>Inherent Risk Rating</b> is the rating before any safeguards. <b>Not Determined</b> means nobody has rated it yet.</k>
+  <k l="X"><b>New.</b> Do not click.</k>
+</fig>
+
+<p>The risk opens in a new tab.</p>
+
+<fig id="p5-3-risk" title="A risk record" alt="The record page of the risk AI agent compliance. The header shows the Inherent Risk Rating and Residual Risk Rating, both Not Determined, and the owner System Administrator. The General section shows name, description, owner, status and assessment method. Below, a Related Content section has a Mitigating Controls table with the buttons Associate, New and Copy from library. Black crosses mark those three buttons.">
+  <k l="A"><b>Inherent Risk Rating</b> and <b>Residual Risk Rating</b> (the rating after safeguards).</k>
+  <k l="B"><b>General</b>: name, description, owner and status.</k>
+  <k l="C"><b>Mitigating Controls</b>: the safeguards linked to this risk. This sample risk has none yet.</k>
+  <k l="X"><b>Associate</b> links a control to the risk. Do not click.</k>
+  <k l="X"><b>New</b> would create a control. Do not click.</k>
+  <k l="X"><b>Copy from library</b> copies a control in. Do not click.</k>
+</fig>
+
+<p><b>Scroll down</b> with your mouse wheel or trackpad until you see the picture called <b>Risk Context</b>. Scrolling changes nothing.</p>
+
+<fig id="p5-4-related" title="Risk Context" alt="The lower part of the risk record. A section named Risk Context draws the risk as a dot connected to a second dot labelled Models. Above it, a table shows No results. The legend reads Primary Parent, Parent and Child.">
+  <k l="A"><b>Risk Context</b> is a small picture of how this risk is linked to other records.</k>
+  <k l="B">The legend: <b>primary parent</b>, <b>parent</b> and <b>child</b> describe the links.</k>
+</fig>
+
+<h3>Open the Controls list</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Assessments</b>.</s>
+  <s>Click <b>Controls</b>.</s>
+</steps>
+
+<fig id="p5-5-menu" title="Menu with Assessments open, Controls marked" alt="The menu with the Assessments section open. The menu icon is marked with a red 5, Assessments with a red 6 and Controls with a red 7.">
+</fig>
+
+<steps>
+  <s>Look at the list (Figure 5.6). Then click the control named <b>CTL_0000002</b>.</s>
+</steps>
+
+<fig id="p5-6-controls" title="The Controls list" alt="The Controls list with the heading Controls (82). The table shows controls CTL_0000001 to CTL_0000006 with a description, the status Approved, a classification and effectiveness columns that read Not Determined. A red 8 marks CTL_0000002.">
+  <k l="A">The list holds <b>82</b> controls.</k>
+  <k l="B"><b>Approved</b> is the status of the control record.</k>
+</fig>
+
+<p>The control opens in a new tab.</p>
+
+<fig id="p5-7-control" title="A control record" alt="The record page of the control CTL_0000002. The header shows design effectiveness and operating effectiveness as Not Determined and the status Approved. The Control Activities section shows control owner, control type Mitigating and domain Model governance. The Task guidance panel shows a message that the control is closed. A black cross marks the Action button.">
+  <k l="A"><b>Control Type: Mitigating.</b> A mitigating control helps reduce a risk.</k>
+  <k l="B"><b>Domain: Model governance.</b> The area of work the control belongs to.</k>
+  <k l="C"><b>Control Closed.</b> The message says all fields are read only. You can only read this record.</k>
+  <k l="X"><b>Action.</b> Do not click.</k>
+</fig>
+
+<div class="callout good"><strong>You should see</strong>
+A risk page and a control page. Both are filed in the AI Risk Library. You saw that a risk can have controls linked to it and that a rating of Not Determined means no rating yet.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>Pick one risk from the list. What safeguard could reduce it?</li><li>How would you check that the safeguard really works?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>The risk list is long: it shows 50 rows per page, the other 50 are on page 2. You do not need them. You cannot see the Risk Context picture: scroll further down. The control record looks different from the risk: that is normal, each kind of record has its own fields.</p>
+</details>
+
+{{quiz 5}}
+</section>
+
+
+<section id="part6" class="page">
+<h2>Part 6 - Laws and questionnaires <span class="pill">28 min</span></h2>
+<p><b>Goal:</b> read a law kept in OpenPages, and read a questionnaire template.</p>
+
+<div class="callout tip"><strong>In plain words</strong>
+A <b>mandate</b> is a law, regulation or guidance document that the organisation keeps track of. A <b>questionnaire template</b> is a ready-made list of questions that people answer, for example about an AI project, so that risks can be spotted. Today you only read them.</div>
+
+<h3>Open the Mandates list</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Compliance Library</b>.</s>
+  <s>Click <b>Mandates</b>.</s>
+</steps>
+
+<fig id="p6-1-menu" title="Menu with Compliance Library open" alt="The menu with the Compliance Library section open, listing Mandates, Sub-Mandates, Requirements, Obligations, Regulation Applicabilities, Regulators and more. The menu icon is marked with a red 1, Compliance Library with a red 2 and Mandates with a red 3.">
+</fig>
+
+<h3>Read one law</h3>
+<steps>
+  <s>Look at the list (Figure 6.2). Then click <b>EU Artificial Intelligence Act</b>.</s>
+</steps>
+
+<fig id="p6-2-mandates" title="The Mandates list" alt="The Mandates list with the heading Mandates (9). The table shows Bill C-27, EU Artificial Intelligence Act, Executive Order on the Safe, Secure and Trustworthy Development and Use of Artificial Intelligence, and Model risk management principles for banks, with a content type of Law, Regulation, Directive or Guidance. A red 4 marks EU Artificial Intelligence Act.">
+  <k l="A">The list holds <b>9</b> mandates.</k>
+  <k l="B"><b>Content Type</b> tells you the kind: Law, Regulation, Directive or Guidance.</k>
+</fig>
+
+<steps>
+  <s>Look at the record (Figure 6.3). Then click the <b>Mandate Compliance Report</b> tab.</s>
+</steps>
+
+<fig id="p6-3-mandate" title="A mandate record" alt="The record page of the mandate EU Artificial Intelligence Act. The General section shows its name, its long title, the content type Regulation, the content source Other and a link to the European Parliament website. The tabs read Task, Activity, Admin and Mandate Compliance Report. A red 5 marks the Mandate Compliance Report tab. A black cross marks the link.">
+  <k l="A"><b>Title</b>: the full official title of the law.</k>
+  <k l="B"><b>Content Type: Regulation.</b></k>
+  <k l="X">The <b>link</b> opens an outside website. Do not click.</k>
+</fig>
+
+<p>The report can take 10 seconds or more to load.</p>
+
+<fig id="p6-4-report" title="The Mandate Compliance Report" alt="The Mandate Compliance Report tab with a Read-only badge, a General section with the name EU Artificial Intelligence Act, a Documented Obligations section with an empty Obligations table, and a Use Case Assessments section with counts for Evaluations, Not Met, Assessment Met and Not Determined.">
+  <k l="A"><b>Read-only</b>: nothing on this tab can be edited.</k>
+  <k l="B"><b>Documented Obligations</b>: the duties taken from the law. None are recorded here yet.</k>
+  <k l="C"><b>Use Case Assessments</b>: how many AI projects were checked against this law. In the lab all counts are <b>0</b>.</k>
+</fig>
+
+<h3>Open a questionnaire template</h3>
+<steps>
+  <s>Click the <b>three-line icon</b> at the top left.</s>
+  <s>Click <b>Assessments</b>.</s>
+  <s>Click <b>Questionnaire Templates</b>.</s>
+</steps>
+
+<fig id="p6-5-menu" title="Menu with Assessments open, Questionnaire Templates marked" alt="The menu with the Assessments section open. The menu icon is marked with a red 6, Assessments with a red 7 and Questionnaire Templates with a red 8.">
+</fig>
+
+<steps>
+  <s>Look at the list (Figure 6.6). Then click <b>AI Use Case Risk Identification</b>.</s>
+</steps>
+
+<fig id="p6-6-templates" title="The Questionnaire Templates list" alt="The Questionnaire Templates list with the heading Questionnaire Templates (5). Rows include AI Agent Onboarding Risk Identification, AI Model Onboarding Risk Identification, AI Use Case and Model Risk Identification, AI Use Case Risk Identification and EU AI Act Applicability Assessment. A red 9 marks AI Use Case Risk Identification.">
+  <k l="A">The list holds <b>5</b> templates. Each description says what the questionnaire is for.</k>
+</fig>
+
+<steps>
+  <s>Look at the template (Figure 6.7). Then click the <b>Editor</b> tab.</s>
+</steps>
+
+<fig id="p6-7-template" title="A questionnaire template" alt="The record page of the questionnaire template AI Use Case Risk Identification. The General section shows its description and the Questionnaire Scoring Method Simple. The tabs read Task, Activity, Admin and Editor. A red 10 marks the Editor tab.">
+  <k l="A"><b>Questionnaire Scoring Method</b>: how answers are scored. Here: Simple.</k>
+</fig>
+
+<p>The Editor shows the questions. Read the picture, then scroll down the right side to read more questions. Scrolling changes nothing.</p>
+
+<fig id="p6-8-editor" title="The questions inside the template" alt="The Editor tab of the template. On the left, Total sections 1 and Total questions 56, with question groups AI Use Case Risk Identification (39), Agentic AI use case risk identification (15) and Synthetic data use risk identification (2). On the right, the first questions are shown. Black crosses mark the pencil and bin icons and the three-dot menu on a question.">
+  <k l="A"><b>Total questions: 56</b>, in one section.</k>
+  <k l="B">The <b>question groups</b> and how many questions each holds: 39, 15 and 2.</k>
+  <k l="C">A <b>question</b> as the person answering will see it.</k>
+  <k l="X">The <b>pencil</b> edits the section. Do not click.</k>
+  <k l="X">The <b>bin</b> deletes the section. Do not click.</k>
+  <k l="X">The <b>three dots</b> on a question open its options. Do not click.</k>
+</fig>
+
+<div class="callout good"><strong>You should see</strong>
+A law with its report tab, and a questionnaire template with 56 questions. You read both and changed nothing.</div>
+
+<div class="callout look"><strong>Pause and talk (3 minutes, no clicking)</strong>
+<ul><li>Why keep laws in the same system as risks and questionnaires?</li><li>Looking at the 56 questions: who in your team could answer them?</li></ul></div>
+
+<details>
+  <summary>Help: something did not work</summary>
+  <p>The Mandate Compliance Report is slow: wait up to 20 seconds. The Editor tab shows pencil and bin icons: they would change a template that everyone shares, so leave them alone. A new browser tab opened (you clicked the link): close that tab with its small x and you are back in the console.</p>
+</details>
+
+{{quiz 6}}
+</section>
+
+
+<section id="part7" class="page">
+<h2>Part 7 - Wrap-up <span class="pill">12 min</span></h2>
+<p><b>Goal:</b> keep a map in your head of where things are.</p>
+
+<h3>Where to find what</h3>
+<table>
+  <tr><th style="width:32%">You want to find</th><th>Path</th></tr>
+  <tr><td>Your own work</td><td>Home &rarr; <b>My Tasks</b></td></tr>
+  <tr><td>Who you are signed in as</td><td>Person icon (top right)</td></tr>
+  <tr><td>The product version</td><td>Question-mark icon &rarr; <b>About</b></td></tr>
+  <tr><td>Business entities (folders)</td><td>Menu &rarr; <b>Organization</b> &rarr; <b>Business Entities</b></td></tr>
+  <tr><td>AI projects</td><td>Menu &rarr; <b>Inventory</b> &rarr; <b>Use Cases</b></td></tr>
+  <tr><td>Risks</td><td>Menu &rarr; <b>Assessments</b> &rarr; <b>Risks</b></td></tr>
+  <tr><td>Controls</td><td>Menu &rarr; <b>Assessments</b> &rarr; <b>Controls</b></td></tr>
+  <tr><td>Laws and regulations</td><td>Menu &rarr; <b>Compliance Library</b> &rarr; <b>Mandates</b></td></tr>
+  <tr><td>Questionnaire templates</td><td>Menu &rarr; <b>Assessments</b> &rarr; <b>Questionnaire Templates</b></td></tr>
+</table>
+
+<div class="callout look"><strong>Pause and talk (3 minutes)</strong>
+<ul><li>Which part will you remember best? Which part would you like to practise again?</li>
+<li>What is one task in your own work where this console could help you find something faster?</li></ul></div>
+
+<h3>Five-minute hunt</h3>
+<p>Use the table above. Find each answer on your own screen and write it in the blank. No clicking on anything with a black cross.</p>
+<ol>
+  <li>How many records are in the <b>Risks</b> list? <span class="blank"></span></li>
+  <li>How many records are in the <b>Controls</b> list? <span class="blank"></span></li>
+  <li>How many records are in the <b>Mandates</b> list? <span class="blank"></span></li>
+  <li>How many <b>Questionnaire Templates</b> are there? <span class="blank"></span></li>
+  <li>What is the <b>Status</b> of the use case WS-DEMO Contract Review Assistant? <span class="blank"></span></li>
+</ol>
+
+<h3>What you did not do, on purpose</h3>
+<p>You did not create, edit, approve or delete anything today. Those tasks come later, with training, and with the right access. Today was about knowing where things are and what they mean.</p>
+
+<h3>Open questions</h3>
+<p>Write any question here. Your facilitator will collect them.</p>
+<p><span class="blank" style="min-width:90%"></span></p>
+<p><span class="blank" style="min-width:90%"></span></p>
+
+{{quiz 7}}
+</section>
+
+
+<section id="help" class="page">
+<h2>If something goes wrong</h2>
+<table>
+  <tr><th style="width:36%">What you see</th><th>What to do</th></tr>
+  <tr><td>Grey boxes where a table should be</td><td>The page is loading. Wait up to 10 seconds. Still grey: refresh with <kbd>F5</kbd>.</td></tr>
+  <tr><td>A menu or popup stays open</td><td>Click the same icon again, or click an empty part of the page. The main menu has an <b>X</b> at the top left where the three-line icon was.</td></tr>
+  <tr><td>A new browser tab opened with an IBM website</td><td>Close that tab with its small x. You are back in the console.</td></tr>
+  <tr><td>A form called "New ..." opened</td><td>Click <b>Cancel</b> at the top right. Nothing is saved. Tell your facilitator.</td></tr>
+  <tr><td>A list shows <b>(0)</b> after you searched</td><td>Check the spelling, click the x in the search box, and try again. Press <kbd>Enter</kbd> to run a search.</td></tr>
+  <tr><td>You cannot find a page</td><td>Open the menu and type part of its name in the <b>Search object type</b> box.</td></tr>
+  <tr><td>Your numbers differ from the pictures</td><td>That is fine. The data can differ between screens. Tell your facilitator if a whole page is missing.</td></tr>
+  <tr><td>You clicked something by mistake</td><td>Do not click anything else. Tell your facilitator.</td></tr>
+</table>
+</section>
+
+<section id="glossary" class="page">
+<h2>Words you will see</h2>
+<table>
+  <tr><th style="width:28%">Word</th><th>Plain meaning</th></tr>
+  <tr><td>OpenPages</td><td>IBM's platform for governance, risk and compliance.</td></tr>
+  <tr><td>GRC</td><td>Governance, risk and compliance: running a company in a controlled, lawful way.</td></tr>
+  <tr><td>Governance console</td><td>The screens you use. Here: <b>IBM watsonx Governance console</b>.</td></tr>
+  <tr><td>Module</td><td>A part of OpenPages that covers one kind of work, such as model risk or regulatory compliance.</td></tr>
+  <tr><td>Record</td><td>One item in a list: one use case, one risk, one law.</td></tr>
+  <tr><td>Business entity</td><td>A unit in OpenPages' organisation tree. It can stand for a company, a department or, as in this lab, a library. Other records are filed under it.</td></tr>
+  <tr><td>Library</td><td>A business entity that holds ready-made examples.</td></tr>
+  <tr><td>Use case</td><td>One AI project: its purpose, its owner and where it stands in review.</td></tr>
+  <tr><td>Risk</td><td>Something that could go wrong.</td></tr>
+  <tr><td>Control</td><td>A safeguard that helps reduce a risk.</td></tr>
+  <tr><td>Inherent / residual rating</td><td>The risk rating before / after safeguards.</td></tr>
+  <tr><td>Mandate</td><td>A law, regulation or guidance document that the organisation keeps track of.</td></tr>
+  <tr><td>Questionnaire template</td><td>A ready-made list of questions that people answer.</td></tr>
+  <tr><td>Status</td><td>A label for where a record stands, for example Proposed or Approved.</td></tr>
+  <tr><td>Stage</td><td>The step a record has reached on its way through review.</td></tr>
+  <tr><td>Task guidance</td><td>The panel on the right of a record. It shows the stage and what is expected next.</td></tr>
+  <tr><td>Tab</td><td>A page you opened (top bar), or a section of a record (under its name).</td></tr>
+</table>
+</section>
+
+<section id="score" class="page">
+<h2>Quiz score</h2>
+<p>Your running total across all seven quizzes. It resets when you reload the page.</p>
+<p id="total-score" class="total">0 answered, 0 correct (35 questions).</p>
+<button type="button" id="reset-all" class="retry">Reset all quizzes</button>
+</section>
+
+
+<section id="facilitator" class="page facil">
+<h2>Facilitator page (not for participants)</h2>
+<p class="sub">Read before you run the workshop. Participants do not need this page.</p>
+
+<h3>1. What this guide was built from</h3>
+<ul>
+  <li>Every screenshot was taken on 1 December 2026 from one live lab console: <b>IBM watsonx Governance console on OpenPages {{version}}</b> (Cloud Pak for Data), signed in as <code>cpadmin</code>, an administrator.</li>
+  <li>The screenshots show the lab user name <code>cpadmin</code>. Participants will see their own name.</li>
+  <li><b>Not tested with a normal participant account.</b> Menus, counts and records can differ for a user with less access. Run the pre-flight check below with a participant-style account.</li>
+  <li>The sign-in page was not captured, so Part 1 describes it in words.</li>
+  <li>The earlier version of this guide (watsonx.governance and OpenScale, with steps that answered a questionnaire and made a decision) is kept in <code>legacy/index-v1.html</code>. Those editing steps are not in this version.</li>
+</ul>
+
+<h3>2. The one record that was created for this workshop</h3>
+<div class="callout note"><strong>Use case <code>WS-DEMO Contract Review Assistant</code></strong>
+Created by the guide author because no suitable sample existed. Owner <code>cpadmin</code>. Status Proposed. Stage Use Case Data Gathering. Primary business entity Use Case Library. It has the text <i>[WORKSHOP SAMPLE ONLY]</i> in its description. Nothing else was created, edited or deleted. Parts 1 and 4 use it. To remove it after the workshop, delete it in the console as an administrator.</div>
+<p>The lab console is shared: the Use Cases list also shows records created by other people. Part 4 tells participants to search <code>WS-DEMO</code> so they only see the sample.</p>
+
+<h3>3. Pre-flight check (do this the day before)</h3>
+<p>Sign in with a participant-style account and confirm each line. If a number differs, update the pictures or the quiz text before the session.</p>
+<ul class="chk">
+  <li><label><input type="checkbox"> Home shows the tabs Home, My Tasks, Subscription Tasks and Oversight Tasks.</label></li>
+  <li><label><input type="checkbox"> The person icon shows the participant's own user name.</label></li>
+  <li><label><input type="checkbox"> Help &rarr; About shows version {{version}}.</label></li>
+  <li><label><input type="checkbox"> Business Entities (22) opens.</label></li>
+  <li><label><input type="checkbox"> Searching <code>WS-DEMO</code> in Use Cases shows the sample use case, and it opens.</label></li>
+  <li><label><input type="checkbox"> Risks (100) opens, and the risk <i>AI agent compliance</i> opens.</label></li>
+  <li><label><input type="checkbox"> Controls (82) opens, and <i>CTL_0000002</i> opens.</label></li>
+  <li><label><input type="checkbox"> Mandates (9) opens, and the <i>EU Artificial Intelligence Act</i> and its Mandate Compliance Report open.</label></li>
+  <li><label><input type="checkbox"> Questionnaire Templates (5) opens, and <i>AI Use Case Risk Identification</i> shows 56 questions in the Editor tab.</label></li>
+  <li><label><input type="checkbox"> Pages open within 10 seconds. They took 5 to 10 seconds in the lab.</label></li>
+  <li><label><input type="checkbox"> <b>Not tested in the lab:</b> the person menu and the Help menu close when you click the same icon again, or an empty part of the page. If they do not, change the wording in Part 1 and in the table "If something goes wrong".</label></li>
+  <li><label><input type="checkbox"> <b>Not tested in the lab:</b> the main menu closes with the X where the three-line icon was.</label></li>
+</ul>
+
+<h3>4. Quiz answer key</h3>
+<p>The quizzes show the right answer and a short reason right after each click. This table is for you.</p>
+{{answers}}
+
+<h3>5. Five-minute hunt (Part 7)</h3>
+<table>
+  <tr><th style="width:8%">#</th><th>Question</th><th style="width:20%">Answer in the lab</th></tr>
+  <tr><td>1</td><td>Records in Risks</td><td>100</td></tr>
+  <tr><td>2</td><td>Records in Controls</td><td>82</td></tr>
+  <tr><td>3</td><td>Records in Mandates</td><td>9</td></tr>
+  <tr><td>4</td><td>Questionnaire Templates</td><td>5</td></tr>
+  <tr><td>5</td><td>Status of WS-DEMO Contract Review Assistant</td><td>Proposed</td></tr>
+</table>
+
+<h3>6. Things we saw in the lab</h3>
+<ul>
+  <li><b>Search needs Enter.</b> A list changes only after the participant presses Enter. A typed term that matches nothing shows (0).</li>
+  <li><b>Pages load slowly.</b> A grey placeholder shows for 5 to 10 seconds. The Mandate Compliance Report took longer.</li>
+  <li><b>One click in the Help area opened IBM's online documentation in a new browser tab</b> during capture (the tab was closed again). We did not confirm which item caused it, so the guide marks <i>Help</i> and <i>IBM GRC Community</i> with a black cross as a precaution.</li>
+  <li><b>The Guided Tours panel</b> opened once and then stopped opening in a later try. It is not part of the workshop.</li>
+  <li><b>Empty areas are normal here.</b> The Home tab is empty, and Models, Deployments, Questionnaire Assessments, Risk Assessments, Policies and Reviews held no records. The guide does not use them.</li>
+  <li><b>The Action menu</b> on the sample use case offers one item, <i>Send for risk and applicability scoping</i>. It was never clicked.</li>
+</ul>
+
+<h3>7. Timing and room</h3>
+<ul>
+  <li>Groups of 4 to 6, each with a helper who can look over shoulders.</li>
+  <li>Read each numbered step aloud and wait until everyone has done it. Check in at the end of every part.</li>
+  <li>Quizzes take about 4 minutes each and the talk boxes 3 minutes. If time is short, run a quiz as a group discussion or skip a talk box.</li>
+  <li>The agenda times are estimates and were not tested with beginners. Run a pilot with 2 or 3 people first if you can.</li>
+  <li>If time runs short, skip Part 5 step 8 (the control record) and the Part 3 cards view (steps 6 and 7). Do not skip the safety rules.</li>
+</ul>
+
+<h3>8. Out of scope (and why)</h3>
+<table>
+  <tr><th style="width:36%">Topic</th><th>Reason</th></tr>
+  <tr><td>Creating or editing records</td><td>Beginners learn to read first. Editing needs training and the right access.</td></tr>
+  <tr><td>Questionnaires: answering, scoring, sending</td><td>Needs a use case that is ready for it. Participants only read a template.</td></tr>
+  <tr><td>Workflow actions (the Action button)</td><td>It moves a record to its next stage and changes it for everyone.</td></tr>
+  <tr><td>Profiles, roles and user setup</td><td>Administration. Not part of this workshop.</td></tr>
+  <tr><td>Settings (gear icon) and system modes</td><td>Administrator tools that affect everyone.</td></tr>
+  <tr><td>Models, deployments and monitoring</td><td>No records in the lab console to show, and not for first-time users.</td></tr>
+</table>
+
+<h3>9. Sources</h3>
+<ul>
+  <li>The screens, counts and wording come from the lab console itself (screenshots of 1 December 2026), including its Help &rarr; About window.</li>
+  <li>The one-line description of OpenPages as IBM's GRC platform follows IBM's product page, <code>ibm.com/products/openpages</code>.</li>
+  <li>Plain-language meanings in the glossary are the author's, written to match what the console shows. Check them against your own training material before you teach them.</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<script>
+{{js}}
+</script>
+</body>
+</html>

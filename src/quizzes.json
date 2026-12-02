@@ -1,0 +1,422 @@
+{
+  "1": {
+    "title": "Part 1",
+    "questions": [
+      {
+        "q": "Which tab on the Home page lists the work assigned to you?",
+        "options": [
+          "Home",
+          "Oversight Tasks",
+          "My Tasks",
+          "Subscription Tasks"
+        ],
+        "correct": 2,
+        "why": "My Tasks shows the work assigned to you. In the lab it shows a chart and a table with the task name, type, stage and due date."
+      },
+      {
+        "q": "You want to know which product version you are using. What do you click?",
+        "options": [
+          "The bell icon, then Notifications",
+          "The question-mark icon, then About",
+          "The person icon, then Log Out",
+          "The gear icon, then Enable System Admin Mode"
+        ],
+        "correct": 1,
+        "why": "The question-mark icon opens the Help menu, and About shows the product name and version (9.2.1.1 in the lab). The bell shows notifications, the person icon shows your account, and the gear is for administrators."
+      },
+      {
+        "q": "Which icon at the top right must you NOT click in this workshop?",
+        "options": [
+          "The person icon",
+          "The bell icon",
+          "The question-mark icon",
+          "The gear icon"
+        ],
+        "correct": 3,
+        "why": "The gear opens administrator tools, for example Enable System Admin Mode. Those tools can change how the system works for everyone."
+      },
+      {
+        "q": "What does the person icon show?",
+        "options": [
+          "Your user name and account options, such as Log Out",
+          "A list of every user in the system",
+          "The risks assigned to you",
+          "The version of the product"
+        ],
+        "correct": 0,
+        "why": "The person menu shows who you are signed in as. Change Profile and Log Out are in the same menu, and you leave both alone today."
+      },
+      {
+        "q": "A tab says 'My Tasks (1)'. What does the number 1 tell you?",
+        "options": [
+          "You have one new notification",
+          "One task is assigned to you",
+          "You have one page open",
+          "One person is signed in"
+        ],
+        "correct": 1,
+        "why": "The number in brackets counts the tasks assigned to you. On your own screen it can be 0, and that is fine."
+      }
+    ]
+  },
+  "2": {
+    "title": "Part 2",
+    "questions": [
+      {
+        "q": "What does the search box at the top of the menu do?",
+        "options": [
+          "It searches inside every record for your words",
+          "It shortens the menu to the item names that match what you type",
+          "It searches the internet",
+          "It finds other people in the system"
+        ],
+        "correct": 1,
+        "why": "The box is labelled 'Search object type'. It only filters the menu. In Part 3 you meet a different search box that filters the rows of a list."
+      },
+      {
+        "q": "You typed risk in the menu search. Under which section did Risks appear?",
+        "options": [
+          "Inventory",
+          "Organization",
+          "Compliance Library",
+          "Assessments"
+        ],
+        "correct": 3,
+        "why": "Risks sits under Assessments, together with Risk Assessments, Risk Assessment Evals and Risk Evals."
+      },
+      {
+        "q": "Under which menu section did you find Use Cases?",
+        "options": [
+          "Inventory",
+          "Assessments",
+          "Organization",
+          "Vendors"
+        ],
+        "correct": 0,
+        "why": "Inventory holds the AI records: Use Cases, Models, Deployments and a few more."
+      },
+      {
+        "q": "What does Close all tabs do?",
+        "options": [
+          "Closes the browser and signs you out",
+          "Deletes every record you opened",
+          "Closes the pages you opened inside the console and leaves Home",
+          "Closes only the page you are on"
+        ],
+        "correct": 2,
+        "why": "It only tidies the tab bar inside the console. Nothing is deleted, the browser stays open, and you stay signed in."
+      },
+      {
+        "q": "You opened Use Cases and then Risks. What is the quickest way back to Use Cases?",
+        "options": [
+          "Click the Use Cases tab in the tab bar",
+          "Sign out and sign in again",
+          "Click New in the Risks list",
+          "Close all tabs and start over"
+        ],
+        "correct": 0,
+        "why": "Every page you open keeps its own tab. Click the tab you want. New would start a new record, which we never do today."
+      }
+    ]
+  },
+  "3": {
+    "title": "Part 3",
+    "questions": [
+      {
+        "q": "In Figure 3.2, how many business entities does the list show?",
+        "options": [
+          "22",
+          "12",
+          "82",
+          "100"
+        ],
+        "correct": 0,
+        "why": "The heading says Business Entities (22) and the bottom bar says 1-22 of 22 items. Read the number in the heading before you start."
+      },
+      {
+        "q": "You typed Foundation in the list search box. What do you do to run the search?",
+        "options": [
+          "Click New",
+          "Press Enter",
+          "Click the Name heading",
+          "Nothing. It runs by itself"
+        ],
+        "correct": 1,
+        "why": "In the lab the list changes only after you press Enter. Then the heading shows how many records matched. Click the X in the box to clear the search."
+      },
+      {
+        "q": "What happens when you click the Name heading once?",
+        "options": [
+          "The records are deleted",
+          "A new business entity is created",
+          "The list order flips: it is sorted by name the other way",
+          "The list switches to cards"
+        ],
+        "correct": 2,
+        "why": "A click on a column heading sorts the list by that column. The arrow next to the heading shows the direction. Nothing is changed in the records."
+      },
+      {
+        "q": "What does the grey line under a name, such as Library > MRG > AI Risk Library, tell you?",
+        "options": [
+          "Who owns the record",
+          "When the record was created",
+          "Whether the record is approved",
+          "Where the record is filed"
+        ],
+        "correct": 3,
+        "why": "The grey line shows where the record is filed, that is, which business entity it belongs to. You will see it again on risks and controls."
+      },
+      {
+        "q": "Which button on a list page do we NOT click, because it starts a new record?",
+        "options": [
+          "The cards icon",
+          "The search box",
+          "The Name heading",
+          "New"
+        ],
+        "correct": 3,
+        "why": "New creates a record. This workshop is look only, so New stays untouched on every list."
+      }
+    ]
+  },
+  "4": {
+    "title": "Part 4",
+    "questions": [
+      {
+        "q": "What is the Status of the sample use case in Figure 4.3?",
+        "options": [
+          "Proposed",
+          "Approved",
+          "Retired",
+          "Rejected"
+        ],
+        "correct": 0,
+        "why": "The Status shows Proposed. The stage on the right (Use Case Data Gathering) is a different thing: it tells you where the record is in its workflow."
+      },
+      {
+        "q": "Which tab shows who changed a record and when?",
+        "options": [
+          "Admin",
+          "Task",
+          "Security Performance Monitoring",
+          "Activity"
+        ],
+        "correct": 3,
+        "why": "The Activity tab is the history: what changed, the new value, who did it and the date and time."
+      },
+      {
+        "q": "Where on the record page do you see which workflow stage the record is in?",
+        "options": [
+          "The Workflow Information box in the Task guidance panel on the right",
+          "The Activity tab only",
+          "The browser address bar",
+          "The bell icon"
+        ],
+        "correct": 0,
+        "why": "Task guidance on the right shows the stage, the due date and what the product expects next."
+      },
+      {
+        "q": "Why do we not use the Action button in this workshop?",
+        "options": [
+          "It prints the record",
+          "It signs you out",
+          "It moves the record to its next stage, which changes the record",
+          "It is broken in the lab"
+        ],
+        "correct": 2,
+        "why": "Action is how a record is sent on to its next stage. That changes the record, so we only look at Figure 4.6."
+      },
+      {
+        "q": "Which tab shows an Associations section with the tabs Models and Deployments?",
+        "options": [
+          "Activity",
+          "Task",
+          "Admin",
+          "Home"
+        ],
+        "correct": 2,
+        "why": "The Admin tab. Below Associations are New and Add buttons, which you do not click. Associations link a record to other records."
+      }
+    ]
+  },
+  "5": {
+    "title": "Part 5",
+    "questions": [
+      {
+        "q": "According to the grey path line, which business entity do the risks in the list belong to?",
+        "options": [
+          "Use Case Library",
+          "AI Risk Library",
+          "Questionnaire Templates",
+          "Foundation Models"
+        ],
+        "correct": 1,
+        "why": "Each row of the list reads Library > MRG > AI Risk Library. The grey path line tells you where a record is filed."
+      },
+      {
+        "q": "In plain words, what is a control?",
+        "options": [
+          "A person who approves records",
+          "A button that deletes a risk",
+          "A report about laws",
+          "A safeguard that helps reduce a risk"
+        ],
+        "correct": 3,
+        "why": "A risk is something that could go wrong. A control is a safeguard that helps stop it or limit the damage."
+      },
+      {
+        "q": "Under Inherent Risk Rating you see 'Not Determined'. What does that mean here?",
+        "options": [
+          "The risk was deleted",
+          "The risk is approved",
+          "No rating has been set yet",
+          "The risk is very high"
+        ],
+        "correct": 2,
+        "why": "Not Determined is the starting value: nobody has rated the risk yet. Inherent means the rating before any safeguards."
+      },
+      {
+        "q": "Which buttons on the risk page do we leave alone, because they would change the risk?",
+        "options": [
+          "Search and Print",
+          "Home and Activity",
+          "Task and Admin",
+          "Associate, New and Copy from library"
+        ],
+        "correct": 3,
+        "why": "Associate links an existing control to the risk and Copy from library copies one in. The New button next to them would create a control. All three change the risk, so we only look."
+      },
+      {
+        "q": "Under which menu section did you find both Risks and Controls?",
+        "options": [
+          "Assessments",
+          "Inventory",
+          "Compliance Library",
+          "Organization"
+        ],
+        "correct": 0,
+        "why": "Assessments holds Risks, Controls, Questionnaire Templates and more. You will use it again in Part 6."
+      }
+    ]
+  },
+  "6": {
+    "title": "Part 6",
+    "questions": [
+      {
+        "q": "What kind of record is the EU Artificial Intelligence Act in the lab?",
+        "options": [
+          "A mandate: a law, regulation or guidance the organisation must follow",
+          "A control: a safeguard",
+          "A use case: one AI project",
+          "A business entity: a folder"
+        ],
+        "correct": 0,
+        "why": "Mandates are the laws, regulations and guidance kept in the Compliance Library. The Content Type column tells you which kind each one is."
+      },
+      {
+        "q": "Which tab of the mandate shows Documented Obligations and Use Case Assessments?",
+        "options": [
+          "Activity",
+          "Admin",
+          "Task",
+          "Mandate Compliance Report"
+        ],
+        "correct": 3,
+        "why": "The Mandate Compliance Report is a read-only summary page. In the lab its counts are zero."
+      },
+      {
+        "q": "In Figure 6.8, how many questions does the AI Use Case Risk Identification template have in total?",
+        "options": [
+          "5",
+          "9",
+          "39",
+          "56"
+        ],
+        "correct": 3,
+        "why": "Total questions is 56. The left side splits them into three groups of 39, 15 and 2. The number 39 is only the first group."
+      },
+      {
+        "q": "Which tab shows the questions inside a questionnaire template?",
+        "options": [
+          "Task",
+          "Activity",
+          "Editor",
+          "Admin"
+        ],
+        "correct": 2,
+        "why": "The Editor tab lists the sections and the questions. It is the screen people use to build a questionnaire, so we only read it."
+      },
+      {
+        "q": "Inside the Editor you see pencil and bin icons. What do you do with them?",
+        "options": [
+          "Click them to tidy the questions",
+          "Leave them alone: they change or delete questions",
+          "Click the bin to start fresh",
+          "Click the pencil to answer the questions"
+        ],
+        "correct": 1,
+        "why": "The pencil edits and the bin deletes. A template is shared, so a change would affect everyone who uses it."
+      }
+    ]
+  },
+  "7": {
+    "title": "Part 7",
+    "questions": [
+      {
+        "q": "Where do you check which user you are signed in as?",
+        "options": [
+          "The bell icon",
+          "The Home tab",
+          "The person icon",
+          "The Risks list"
+        ],
+        "correct": 2,
+        "why": "The person icon (Part 1) shows your user name."
+      },
+      {
+        "q": "You want the list of AI risks. Which path is right?",
+        "options": [
+          "Menu, Inventory, Use Cases",
+          "Menu, Assessments, Risks",
+          "Menu, Compliance Library, Mandates",
+          "Menu, Organization, Business Entities"
+        ],
+        "correct": 1,
+        "why": "Risks are under Assessments (Part 5). Use Cases are under Inventory, Mandates under Compliance Library and Business Entities under Organization."
+      },
+      {
+        "q": "Where do you find laws and regulations such as the EU Artificial Intelligence Act?",
+        "options": [
+          "Controls, under Assessments",
+          "Risks, under Assessments",
+          "Business Entities, under Organization",
+          "Mandates, under Compliance Library"
+        ],
+        "correct": 3,
+        "why": "Mandates under Compliance Library (Part 6)."
+      },
+      {
+        "q": "You see a button you do not recognise. What is the safe move?",
+        "options": [
+          "Click it to find out what it does",
+          "Do not click it. Ask your facilitator",
+          "Click it twice to be sure",
+          "Refresh the page and then click it"
+        ],
+        "correct": 1,
+        "why": "Stopping and asking is always safe. A click on an unknown button can change a record for everyone."
+      },
+      {
+        "q": "Which of these did you do in this workshop?",
+        "options": [
+          "Create a new use case",
+          "Edit a risk rating",
+          "Open records and read their details",
+          "Delete a control"
+        ],
+        "correct": 2,
+        "why": "Today was look only: you opened lists and records and read them. You never created, edited or deleted anything."
+      }
+    ]
+  }
+}

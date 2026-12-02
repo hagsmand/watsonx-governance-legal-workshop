@@ -1,0 +1,7 @@
+
+# Pilot user credentials: plaintext passwords, never commit
+credentials/
+
+# Local capture toolkit and raw screenshots (raw frames contain other participants data)
+.workshop-build/
+.claude/
